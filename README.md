@@ -22,7 +22,7 @@ While I am irked at how needlessly difficult this safety freature makes modding 
 
 ## Choppers, Choppers, and Choppers: A Mod for Ortiel's Quazi-clicker game.
 
-This mod add 3 types of Choppers:
+This mod adds 3 types of Choppers:
 
 # Chopper 1: The Motorcycle. Useful for exploring. Also helps with hunting and possibly gathering.
 
