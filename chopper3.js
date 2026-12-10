@@ -1034,7 +1034,33 @@ G.AddData({
             partOf:'food',
             category:'food',
         });
-        
+
+        new G.Res({
+            name:'unexplained meat',
+            desc:'???? I  thought we had less [unexplained meat, Raw Meat] than that. Oh well, never a gift horse in the mouth!',
+            icon:[5,7],
+            turnToByContext:{'eating':{'health':-0.1,'happiness':-0.01,'bone':0.2},'decay':{'spoiled food':1}},
+            partOf:'food',
+            category:'food',
+        });
+
+        new G.Res({
+            name:'cooked unexplained meat',
+            desc:'Too tough. Unpleasant aftertaste. Disappointing. Wouldn\'t recommend.',
+            icon:[6,7],
+            turnToByContext:{'eating':{'health':-0.01,'happiness':-0.04,'bone':0.2},'decay':{'spoiled food':1}},
+            partOf:'food',
+            category:'food',
+        });
+
+        new G.Res({
+            name:'cured unexplained meat',
+            desc:'Finger food.',
+            icon:[11,6],
+            turnToByContext:{'eating':{'health':0.01,'happiness':0.00,'bone':0.1},'decay':{'cured unexplained meat':0.95,'spoiled food':0.05}},
+            partOf:'food',
+            category:'food',
+        });
         
         G.props['perishable materials list']=[];
         
