@@ -2384,9 +2384,16 @@ G.AddData({
             modes:{ "wandering": {
                 name: "Wandering",
                 desc: "Wanders known [land] and reports anything interesting."
-            }},
+            },
+            "unbladed chopper wandering":{
+                name:'Unbladed Chopper Wandering',
+		        desc:'Explores [land] much faster with the help of Harley and Davidson.',
+		    use:{'unbladed chopper':1}
+            }
+            },
             effects:[
                 {type:'explore',explored:0.1,unexplored:0, mode: "wandering"},
+                {type:'explore',explored:0.3,unexplored:0,mode:"unbladed chopper wanderer"},
                 {type:'function',func:unitGetsConverted({},0.01,0.05,'[X] [people].','wanderer got lost','wanderers got lost'),chance:1/100}
             ],
             gizmos:true,
@@ -2401,9 +2408,16 @@ G.AddData({
             use:{'worker':1},
             staff:{'stone tools':1},
             effects:[
-                {type:'explore',explored:0,unexplored:0.01},
+                {type:'explore',explored:0,unexplored:0.01, mode:"scouting"},
                 {type:'function',func:unitGetsConverted({},0.01,0.05,'[X] [people].','scout got lost','scouts got lost'),chance:1/300}
             ],
+            gizmos:true,
+            modes:{
+                "scouting": {
+                    name: "Scouting",
+                    desc: "Explores, seeking new [land]."
+                },
+            },
             req:{'scouting':true},
             category:'exploration',
         });
