@@ -3357,7 +3357,7 @@ G.AddData({
         new G.Policy({
             name:'can opening',
             desc:'Your people will use [stone tools] and [knapped tools] to open [tinned meal]. Policy will end upon running out of tools',
-            icon:[0,0,'chopperSheet'],
+            icon:[6,12,3,1],//[0,0,'chopperSheet'],
             cost:{'influence':1,'stone tools':5},
             startMode:'off',
             req:{'rules of food':true},
@@ -3367,6 +3367,7 @@ G.AddData({
             effectsOff:[
                 {type:'make part of',what:['tinned meal'],parent:''},
             ],
+            category:'food',
         });
 
         new G.Policy({
